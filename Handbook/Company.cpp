@@ -61,3 +61,4 @@ void Company::SetActivity(const std::string& activity)
     Activity = activity;
 }
 
+
